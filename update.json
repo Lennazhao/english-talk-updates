@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://lennazhao.github.io/english-talk-updates/english-talk-v1.1.1.apk",
-  "sha256": "08977cac7497dcbd10acf08142a2a0f500f4c2a86d1d47f666785025934f6d0c",
-  "notes": "v1.1.1：使用两张本地背景图片；学习卡、练习区、底部导航和按钮升级为毛玻璃透明效果与暖色/靛蓝配色。"
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://lennazhao.github.io/english-talk-updates/english-talk-v1.1.2.apk",
+  "sha256": "fc44b2253b16852c412d826d859b7c93a6fde894295790afb60e0c9cb755a0ff",
+  "notes": "v1.1.2：使用最新提供的照片作为本地 App 背景，加入深色保护遮罩和毛玻璃透明学习卡、导航与按钮。"
 }
